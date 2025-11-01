@@ -1,0 +1,71 @@
+/* Estilo para el contenedor del nombre del archivo */
+.file-input-hidden {
+  width: 0.1px;
+  height: 0.1px;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+  z-index: -1;
+}
+
+.images-multiple-container {
+  display: flex;
+  /* flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px; */
+}
+
+.input-imagenes {
+  border: 3px dashed #ccc;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 0;
+  transition: border-color 0.3s;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#vector-plus {
+  width: 100px;
+  height: 100px;
+  fill: none;
+  stroke: #7f7f7f;
+  transition: all 0.8s;
+}
+
+.input-imagenes:hover {
+  border-color: #888;
+  background-color: #f0f0f0;
+  #vector-plus {
+    stroke: #555;
+    width: 120px;
+    height: 120px;
+  }
+}
+.input-imagenes:active {
+  border-color: #555;
+  background-color: #e0e0e0;
+}
+
+.imagen-preview {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.input-imagen-show {
+  border: 3px solid #ccc;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 0;
+  transition: border-color 0.3s;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
